@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sheetal Poudel</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+         <nav id="navbar">
+            <button onclick="goTo('about')">About</button>
+            <button onclick="goTo('tech')">Tech Projects</button>
+            <button onclick="goTo('art')">Art Projects</button>
+        </nav>
+        <header id = "banner">
+            <h1>Sheetal Poudel</h1>
+            <p>Creative developer . Artist . UX Designer</p> 
+            <div class="button-row">
+                <button onclick="shuffleProjects()">Shuffle Art</button>
+                 <button onclick="changeBanner()">Change Banner</button>
+            </div>    
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I'm Sheetal. I like software development and analysis, UX design and making art.</p>
+        </section>
+        
+        <section id="art">
+            <h2>Art Projects</h2>
+            <div id="projects" class="container">
+            <div class="box" id="b1" onclick="highlight('b1')">
+                <h3>Bee</h3>
+                <img src="images/bee.jpg" />
+                <p>Realistic painting</p>
+            </div>
+            
+            <div class="box">
+                <h3>Owls</h3>
+                <img src="images/owls.jpg" />
+                <p>Clay on acrylic</p>
+            </div>
+
+        </div>
+        </section>
+
+        <section id="tech">
+            <h2>Tech Projects</h2>
+            <p>I'll add Tech Projects here as I go.</p>
+            <br/>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris consequat, erat ut sollicitudin semper, nisl nibh commodo lectus, at hendrerit lacus justo sit amet lectus. Nam vitae felis vitae augue faucibus hendrerit sed at magna. Proin quis posuere ante. Maecenas mollis faucibus dolor eget ornare. Nullam molestie fermentum augue ut cursus. Aliquam rhoncus consequat nisi, in malesuada eros euismod id. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+
+Etiam tincidunt vitae augue nec bibendum. Phasellus sed tortor tempor, pulvinar urna sed, congue diam. Nunc suscipit fermentum lorem, vitae convallis odio ultricies quis. Nunc dapibus lacus eget arcu pharetra eleifend eu ut sapien. Duis at eros at sapien luctus scelerisque vitae ac eros. Cras id rutrum ipsum. Mauris eleifend nulla quis ante fringilla commodo nec a odio. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse posuere sagittis enim ut mollis.
+
+Proin sed erat quis ipsum ultrices vestibulum. Aliquam massa erat, luctus sed interdum eu, vehicula eget magna. Nulla vulputate sodales mi feugiat bibendum. Phasellus at pellentesque ligula, non tempus ante. Nulla cursus nulla non velit hendrerit mattis. Aliquam sodales sed neque sed facilisis. Ut in facilisis elit, vel aliquam tellus. Nam sit amet efficitur augue. Nunc eget sodales nibh. Praesent vitae varius erat. Phasellus condimentum lobortis mi et imperdiet.
+
+Sed varius fringilla fringilla. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec elementum mattis elit ut cursus. Sed ac porta ex. Etiam elit sem, imperdiet sit amet tempus ac, convallis vel eros. Nunc risus lectus, congue ac rutrum sed, fringilla eu tellus. Nam venenatis placerat lectus id sollicitudin. Phasellus est nibh, auctor quis est vitae, dignissim imperdiet urna. Praesent molestie molestie metus viverra viverra. Sed vitae orci dignissim dui egestas tincidunt quis nec tortor. Phasellus sed condimentum tortor, non iaculis velit. Praesent rhoncus velit at lacus dapibus gravida. Praesent ultrices rhoncus elit, a venenatis dolor posuere at.
+
+In vitae nibh suscipit, tempus eros mollis, elementum nisl. Vivamus efficitur, nisi non imperdiet ultricies, nisl lectus luctus urna, non vulputate urna ipsum in neque. Etiam ac lacinia neque. Maecenas non aliquam arcu. Morbi aliquet non risus a euismod. Nunc ac dolor nisi. Fusce ligula nunc, egestas eget libero sit amet, pellentesque consequat augue. Quisque a tempor arcu. Vivamus vitae urna eget nisi vulputate congue. Proin mattis sem vitae diam gravida, sed pharetra nibh efficitur. Vivamus consectetur ipsum nec magna semper condimentum. Nam pharetra tellus at aliquam bibendum. Maecenas id maximus urna. Mauris vitae pharetra nunc, quis ornare nunc. Duis vulputate quis sem euismod lobortis. Aenean laoreet malesuada suscipit.
+
+Generated 5 paragraphs, 421 words, 2842 bytes of Lorem Ipsum</p>
+        </section>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
