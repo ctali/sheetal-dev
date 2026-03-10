@@ -58,8 +58,9 @@ section{
 
 #banner button{
     padding:10px 20px;
+    
     border:none;
-    background:white;
+    background: white;
     color:#3a7bd5;
     font-weight:bold;
     border-radius:6px;
@@ -99,4 +100,23 @@ section{
 .box img{
     width:100%;
     border-radius:6px;
+}
+
+.counter
+{
+    text-align: center;
+    padding: 60px;
+}
+
+#btnCount
+{
+    margin-left: 500px;
+    padding:10px 20px;
+    border:none;
+    background:white;
+    color:#3a7bd5;
+    font-weight:bold;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.2s;
 }

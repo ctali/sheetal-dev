@@ -16,7 +16,8 @@
             <div class="button-row">
                 <button onclick="shuffleProjects()">Shuffle Art</button>
                  <button onclick="changeBanner()">Change Banner</button>
-            </div>    
+
+            
         </header>
 
         <section id="about">
@@ -25,8 +26,10 @@
         </section>
         
         <section id="art">
-            <h2>Art Projects</h2>
-            <div id="projects" class="container">
+         <h2>Art Projects</h2>
+         <div id="projects" >
+
+         <div class="container">
             <div class="box" id="b1" onclick="highlight('b1')">
                 <h3>Bee</h3>
                 <img src="images/bee.jpg" />
@@ -38,8 +41,15 @@
                 <img src="images/owls.jpg" />
                 <p>Clay on acrylic</p>
             </div>
-
         </div>
+            
+            <div class="button-row">
+                 <button id="btnCount" onclick="countProjects()">Count Projects</button>
+                 <p id="projectCount"></p>
+            </div>   
+        </div>
+
+        
         </section>
 
         <section id="tech">

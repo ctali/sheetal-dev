@@ -20,6 +20,22 @@ function goTo(section){
 
 }
 
+function countProjects(){
+
+    let projects = document.getElementsByClassName("box");
+    let total = 0;
+
+    for(let i = 0; i < projects.length; i++){
+        total = total + 1;
+    }
+
+    if(total > 0){
+        document.getElementById("projectCount").innerText =
+        "Total projects: " + total;
+    }
+
+}
+
 function changeBanner(){
 
     let banner = document.getElementById("banner");
